@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-labelledby="langs-title langs-desc">
+  <title id="langs-title">Most Used Languages</title>
+  <desc id="langs-desc">Top programming languages across public non-fork repositories for FreddyRamirez202.</desc>
+  <defs>
+    <clipPath id="progress-clip">
+      <rect x="25" y="58" width="445" height="10" rx="5" ry="5"/>
+    </clipPath>
+  </defs>
+  <style>
+    .title { font: 700 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #bd93f9; }
+    .label { font: 600 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f8f8f2; }
+    .pct { font: 600 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #ff79c6; }
+    .footer { font: 400 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #6272a4; }
+  </style>
+  <rect x="0.5" y="0.5" rx="8" ry="8" width="494" height="194" fill="#282a36" stroke="#44475a" stroke-width="1"/>
+  <text x="25" y="36" class="title">Most Used Languages</text>
+  <g clip-path="url(#progress-clip)">
+    <rect x="25.00" y="58" width="133.50" height="10" fill="#89e051"/>
+    <rect x="158.50" y="58" width="131.72" height="10" fill="#3572A5"/>
+    <rect x="290.22" y="58" width="126.38" height="10" fill="#A97BFF"/>
+    <rect x="416.60" y="58" width="52.51" height="10" fill="#b07219"/>
+    <rect x="469.11" y="58" width="0.89" height="10" fill="#34EB6B"/>
+  </g>
+  <g transform="translate(25, 100)">
+    <circle cx="5" cy="-4" r="5" fill="#89e051"/>
+    <text x="18" y="0" class="label">Shell</text>
+    <text x="205" y="0" class="pct" text-anchor="end">30.0%</text>
+  </g>
+  <g transform="translate(255, 100)">
+    <circle cx="5" cy="-4" r="5" fill="#3572A5"/>
+    <text x="18" y="0" class="label">Python</text>
+    <text x="205" y="0" class="pct" text-anchor="end">29.6%</text>
+  </g>
+  <g transform="translate(25, 128)">
+    <circle cx="5" cy="-4" r="5" fill="#A97BFF"/>
+    <text x="18" y="0" class="label">Kotlin</text>
+    <text x="205" y="0" class="pct" text-anchor="end">28.4%</text>
+  </g>
+  <g transform="translate(255, 128)">
+    <circle cx="5" cy="-4" r="5" fill="#b07219"/>
+    <text x="18" y="0" class="label">Java</text>
+    <text x="205" y="0" class="pct" text-anchor="end">11.8%</text>
+  </g>
+  <g transform="translate(25, 156)">
+    <circle cx="5" cy="-4" r="5" fill="#34EB6B"/>
+    <text x="18" y="0" class="label">AIDL</text>
+    <text x="205" y="0" class="pct" text-anchor="end">0.2%</text>
+  </g>
+  <text x="470" y="180" class="footer" text-anchor="end">Public non-fork repositories</text>
+</svg>

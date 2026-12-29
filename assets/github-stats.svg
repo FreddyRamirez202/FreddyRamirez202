@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-labelledby="stats-title stats-desc">
+  <title id="stats-title">FreddyRamirez202's GitHub Stats</title>
+  <desc id="stats-desc">Public GitHub statistics for FreddyRamirez202: 6 repos, 0 stars, 12 commits, 1 pull requests, 1 issues, 7 followers.</desc>
+  <style>
+    .title { font: 700 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #bd93f9; }
+    .label { font: 600 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f8f8f2; }
+    .value { font: 700 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #8be9fd; }
+    .footer { font: 400 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #6272a4; }
+  </style>
+  <rect x="0.5" y="0.5" rx="8" ry="8" width="494" height="194" fill="#282a36" stroke="#44475a" stroke-width="1"/>
+  <text x="25" y="36" class="title">FreddyRamirez202's GitHub Stats</text>
+  <line x1="25" y1="48" x2="470" y2="48" stroke="#44475a" stroke-width="1"/>
+  <g transform="translate(28, 74)">
+    <circle cx="6" cy="-4" r="4.5" fill="#8be9fd"/>
+    <text x="20" y="0" class="label">Public Repos</text>
+    <text x="195" y="0" class="value" text-anchor="end">6</text>
+  </g>
+  <g transform="translate(260, 74)">
+    <circle cx="6" cy="-4" r="4.5" fill="#f1fa8c"/>
+    <text x="20" y="0" class="label">Total Stars</text>
+    <text x="195" y="0" class="value" text-anchor="end">0</text>
+  </g>
+  <g transform="translate(28, 112)">
+    <circle cx="6" cy="-4" r="4.5" fill="#50fa7b"/>
+    <text x="20" y="0" class="label">Total Commits</text>
+    <text x="195" y="0" class="value" text-anchor="end">12</text>
+  </g>
+  <g transform="translate(260, 112)">
+    <circle cx="6" cy="-4" r="4.5" fill="#ff79c6"/>
+    <text x="20" y="0" class="label">Pull Requests</text>
+    <text x="195" y="0" class="value" text-anchor="end">1</text>
+  </g>
+  <g transform="translate(28, 150)">
+    <circle cx="6" cy="-4" r="4.5" fill="#ffb86c"/>
+    <text x="20" y="0" class="label">Total Issues</text>
+    <text x="195" y="0" class="value" text-anchor="end">1</text>
+  </g>
+  <g transform="translate(260, 150)">
+    <circle cx="6" cy="-4" r="4.5" fill="#bd93f9"/>
+    <text x="20" y="0" class="label">Followers</text>
+    <text x="195" y="0" class="value" text-anchor="end">7</text>
+  </g>
+  <text x="470" y="180" class="footer" text-anchor="end">Auto-updated via GitHub Actions</text>
+</svg>
