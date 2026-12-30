@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-labelledby="stats-title stats-desc">
   <title id="stats-title">FreddyRamirez202's GitHub Stats</title>
-  <desc id="stats-desc">Public GitHub statistics for FreddyRamirez202: 6 repos, 0 stars, 12 commits, 1 pull requests, 1 issues, 7 followers.</desc>
+  <desc id="stats-desc">Public GitHub statistics for FreddyRamirez202: 6 repos, 0 stars, 14 commits, 2 pull requests, 1 issues, 7 followers.</desc>
   <style>
     .title { font: 700 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #bd93f9; }
     .label { font: 600 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f8f8f2; }
@@ -23,12 +23,12 @@
   <g transform="translate(28, 112)">
     <circle cx="6" cy="-4" r="4.5" fill="#50fa7b"/>
     <text x="20" y="0" class="label">Total Commits</text>
-    <text x="195" y="0" class="value" text-anchor="end">12</text>
+    <text x="195" y="0" class="value" text-anchor="end">14</text>
   </g>
   <g transform="translate(260, 112)">
     <circle cx="6" cy="-4" r="4.5" fill="#ff79c6"/>
     <text x="20" y="0" class="label">Pull Requests</text>
-    <text x="195" y="0" class="value" text-anchor="end">1</text>
+    <text x="195" y="0" class="value" text-anchor="end">2</text>
   </g>
   <g transform="translate(28, 150)">
     <circle cx="6" cy="-4" r="4.5" fill="#ffb86c"/>
